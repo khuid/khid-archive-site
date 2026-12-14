@@ -49,8 +49,8 @@ export const metadata: Metadata = {
   // SVG 파비콘을 못 쓰는 브라우저(사파리)는 모드별 PNG로 대체
   icons: {
     icon: [
-      { url: "/favicon/icon-light.png", type: "image/png", sizes: "64x64", media: "(prefers-color-scheme: light)" },
-      { url: "/favicon/icon-dark.png", type: "image/png", sizes: "64x64", media: "(prefers-color-scheme: dark)" },
+      { url: "/favicon/icon-light.png", type: "image/png", sizes: "96x96", media: "(prefers-color-scheme: light)" },
+      { url: "/favicon/icon-dark.png", type: "image/png", sizes: "96x96", media: "(prefers-color-scheme: dark)" },
       { url: "/favicon/icon.svg", type: "image/svg+xml", sizes: "any" },
     ],
   },
