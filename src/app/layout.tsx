@@ -29,7 +29,7 @@ const previewImage = {
 };
 
 export const metadata: Metadata = {
-  title: "KHID Online Graduation Exhibition Archive",
+  title: "경희대학교 산업디자인학과 졸업전시 아카이브 | KHID Archive",
   description:
     "경희대학교 산업디자인학과 졸업전시 온라인 아카이브. Kyung Hee University Industrial Design graduation exhibition archive.",
   // 링크 공유 미리보기의 굵은 제목 (탭 제목과 따로 지정)
